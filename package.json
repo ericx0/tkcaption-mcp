@@ -1,0 +1,37 @@
+{
+  "name": "tkcaption-mcp",
+  "version": "1.0.0",
+  "description": "Remote MCP Server & lightweight stdio bridge for tkcaption — extract TikTok & YouTube transcripts, captions, timestamps, and channel video lists.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "tkcaption-mcp": "./bin/tkcaption-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE",
+    "server.json",
+    "glama.json"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "youtube",
+    "tiktok",
+    "transcript",
+    "captions",
+    "subtitles"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ericx0/tkcaption-mcp.git"
+  },
+  "homepage": "https://tkcaption.com/mcp",
+  "bugs": {
+    "url": "https://github.com/ericx0/tkcaption-mcp/issues"
+  }
+}
